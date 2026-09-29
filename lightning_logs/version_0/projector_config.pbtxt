@@ -1,0 +1,5 @@
+embeddings {
+  tensor_name: "stock:00272"
+  metadata_path: "00272/stock\\metadata.tsv"
+  tensor_path: "00272/stock\\tensors.tsv"
+}
