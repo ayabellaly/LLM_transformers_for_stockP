@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.log
+.vscode/
+lightning_logs/
+experiments/lightning_logs/
+# large or licensed data: rebuilt by the scripts
+data/raw/fnspid/
+data/processed/panel*/
+data/processed/experiment_dataset*.csv
+data/processed/fnspid_*.csv
+# per-seed forecasts and old results: rebuilt by the scripts
+experiments/results/
+experiments/results_prior/preds/
+experiments/results_prior/panel/*/
+experiments/results_prior/logs/
+# manuscript files
+article/
+wiley_latex/
+latex/
+*.zip
+*.docx

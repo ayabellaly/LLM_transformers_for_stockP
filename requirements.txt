@@ -1,0 +1,13 @@
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+ta==0.11.0
+torch==2.14.0
+lightning==2.6.6
+pytorch-forecasting==1.8.0
+xgboost==3.2.0
+transformers==5.18.0
+yfinance==1.7.0
+matplotlib==3.11.2
